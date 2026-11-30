@@ -8,3 +8,15 @@ print("\n", numero_mas_bajo)
 
 numero = round(12.876327864,6) # agregar decimales con la coma
 print("\n", numero)
+
+# resultado bool
+resultado_bool = bool(None) # vacio o none -> falso
+print("\n", resultado_bool)
+resultado_bool = bool (-1) # cualquier valor distinto a cero -> true
+print("\n", resultado_bool)
+
+# all retorna bool pero para iterables
+resultado_all = all([234, "true", "Hola"])
+print("\n", resultado_all)              # True
+resultado_all = all([234, None, "Hola"])
+print("\n", resultado_all)              # False
