@@ -31,11 +31,7 @@ def numeros_primos(num):
 
 # crea una lista con todos los primos
 def primos_hasta(num):
-    primos = []
-    for i in range(2,num+1):
-        resultado = numeros_primos(i)
-        if resultado == True: primos.append(i)
-    return primos
+    return list(filter(numeros_primos, range(2, num + 1)))
 
 resultado = primos_hasta(13)
 print(f"\nEl resultado es {resultado}")
