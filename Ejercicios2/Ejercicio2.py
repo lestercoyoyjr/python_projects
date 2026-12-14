@@ -54,4 +54,4 @@ def fibonnacci (num):
             a, b = b, a+b
 
 resultado = fibonnacci(20)
-print(f"'nResuldado {resultado}")
+print(f"\nResultado {resultado}")
